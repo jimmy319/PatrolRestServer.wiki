@@ -7,6 +7,8 @@ PatrolRestServer 主要由兩個部份組成
 
 *Note:此安裝流程僅適用於 windows os*
 
+##Part1 Web Server##
+
 ###安裝 Node.js###
 
 1. 前往 [Node.js 官網](http://nodejs.org/) 下載安裝檔
@@ -23,7 +25,46 @@ PatrolRestServer 主要由兩個部份組成
 
 1. 移動至 web root folder 例: `C:\nodeServer`
 2. 建立 express project by `C:\nodeServer>express restAPI` (restAPI 為 project name)
-3. 修改 dependency 設定檔
+3. 進入 project folder (restAPI)，修改 dependency 設定檔 package.json，在 dependency 物件加入下列兩個屬性: `"mongodb": "*"` & `"mongoskin": "*"`，修改後的文件如下所示:
 
-    var i=0;
-    i<1;
+    {
+    "name": "application-name",
+    "version": "0\.0\.1",
+        "private": true,
+        "scripts": {
+            "start": "node ./bin/www"
+        },
+        "dependencies": {
+            "express": "~4.0.0",
+            "static-favicon": "~1.0.0",
+            "morgan": "~1.0.0",
+            "cookie-parser": "~1.0.1",
+            "body-parser": "~1.0.0",
+            "debug": "~0.7.4",
+            "jade": "\*",
+            "mongodb": "\*",
+            "mongoskin": "\*"
+        }
+    }
+
+4. 回到 cmd 視窗移動至 project 目錄，輸入`C:\nodeServer\restAPI>npm install`，開始安裝所需 resource
+
+###啟動 Web server###
+
+1. 移動至 project 目錄，`C:\nodeServer\restAPI`
+2. 輸入`npm start`啟動 server
+3. 出現以下訊息表示成功開啟
+
+    \> application\-name\@0\.0\.1 start D:\\sites\\node\\nodetest1
+    \> node \.\/bin\/www
+4. 至 Browser 輸入 `http://localhost:3000/` 測試是否成功
+
+***
+
+##Part2 MongoDB##
+
+###安裝MongoDB###
+
+1. 下載 MongoDB [安裝檔](https://www.mongodb.org/downloads) 
+2. 安裝 MongoDB (一鍵安裝)
+3. 設定 database 資料存放位置
