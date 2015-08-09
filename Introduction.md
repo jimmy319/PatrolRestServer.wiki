@@ -101,4 +101,5 @@ PatrolRestServer 主要由兩個部份組成
 3. run `node index.js` 即成功開啟 socket server (port: 55056)
 
 Note: 如果發生 econnrefused error 導致 socket server crash，請先確認 Node Web Server 是否正常運作
+
 Note: Log 會寫在 socketServer 根目錄下以供 debug 用
