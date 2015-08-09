@@ -80,7 +80,7 @@ PatrolRestServer 主要由兩個部份組成
 1. 建立 database 'restAPI': 移動至 mongoDB 安裝目錄之下的 bin(Default: C:\Program Files\MongoDB 2.6 standard\bin)，
    輸入以下指令建立 database `C:\Program Files\MongoDB 2.6 standard\bin>mongo` 進入 mongo shell 輸入 `use restAPI`
    完成建立 DB
-2. 建立有 root 權限的 super user: `db.user.insert({name:'xxx',email:'xxx',pwd:'xxx',isSuper:'1'})`
+2. 建立有 root 權限的 super user: `db.user.insert({name:'xxx',email:'xxx',pwd:'xxx',cardId:'77777777',isSuper:'1'})`
 
 ***
 
