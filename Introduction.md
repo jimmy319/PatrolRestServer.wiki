@@ -91,3 +91,13 @@ PatrolRestServer 主要由兩個部份組成
 1. 下載 source code [git repo](https://github.com/jimmy319/PatrolRestServer.git)
 2. 覆蓋到 project folder `C:\nodeServer\restAPI`
 3. 到 node cmd 視窗，`ctrl+c` shut down server，再輸入 `npm start` 重啟即完成 server 設定
+
+***
+
+##Part4 Run Socket Server##
+
+1. 新開一個 cmd console
+2. 進往 project folder `C:\nodeServer\restAPI` 下的 socketServer 目錄
+3. run `node index.js` 即成功開啟 socket server (port: 55056)
+
+Note: 如果發生 econnrefused error 導致 socket server crash，請先確認 Node Web Server 是否正常運作
